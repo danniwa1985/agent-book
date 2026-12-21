@@ -9,7 +9,7 @@ client = boto3.client(
 
 streaming_response = client.converse_stream(
     # 前回成功した modelId と同じ値にしてください
-    modelId="us.anthropic.claude-sonnet-4-6",
+    modelId="jp.anthropic.claude-sonnet-4-6",
     messages=[
         {
             "role": "user",

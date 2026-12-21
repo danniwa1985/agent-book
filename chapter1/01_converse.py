@@ -9,7 +9,7 @@ client = boto3.client(
 
 # Converse APIでモデルを呼び出す
 response = client.converse(
-    modelId="us.anthropic.claude-sonnet-4-6",
+    modelId="jp.anthropic.claude-sonnet-4-6",
     messages=[
         {
             "role": "user",
