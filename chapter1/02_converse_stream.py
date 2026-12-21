@@ -1,7 +1,11 @@
 import boto3
 
-# 前回と同じクライアント設定を使用
-client = boto3.client("bedrock-runtime")
+# Bedrock Runtimeクライアントを作成
+client = boto3.client(
+    "bedrock-runtime",
+    region_name="us-east-1"
+)
+
 
 streaming_response = client.converse_stream(
     # 前回成功した modelId と同じ値にしてください
