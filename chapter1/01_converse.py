@@ -4,7 +4,7 @@ import boto3
 # Bedrock Runtimeクライアントを作成
 client = boto3.client(
     "bedrock-runtime",
-    region_name="us-east-1"
+    region_name="ap-northeast-1"
 )
 
 # Converse APIでモデルを呼び出す
